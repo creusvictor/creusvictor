@@ -29,6 +29,7 @@ I hold some of the most rigorous certifications in the industry, reflecting my e
     * 🎓 **Elastic Certified Analyst**
 * **Cloud Native:**
     * ☸️ **Certified Kubernetes Administrator (CKA)**
+    * ☸️ **Certified Kubernetes Security Specialist (CKS)**
 
 ---
 
