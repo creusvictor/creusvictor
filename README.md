@@ -14,7 +14,7 @@ I am a **DevOps Engineer** specializing in the design and implementation of larg
 | **Logs & Analysis** | `Elastic Stack (Expert)`, `Loki` |
 | **Tracing (APM)** | `Elastic APM Server`, `Grafana Tempo`, `OpenTelemetry` |
 | **Infrastructure as Code** | `Terraform`, `Ansible`, `Packer` |
-| **Cloud Native** | `Kubernetes (CKA)`, `Docker`, `ArgoCD` |
+| **Cloud Native** | `Kubernetes (CKA, CKS)`, `Docker`, `ArgoCD` |
 | **Scripting** | `Python`, `Bash` |
 
 ---
