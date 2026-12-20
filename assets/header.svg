@@ -11,16 +11,17 @@
       .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
     
       .role { font-size: 20px; font-weight: 600; font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
-      .word { fill: #88C0D0; opacity: 0; animation: rotate 9s ease-in-out infinite; }
-      .w2 { animation-delay: 3s; } .w3 { animation-delay: 6s; }
-      .fixed { fill: #ECEFF4; opacity: 0; animation: fadeIn 1.2s ease-in-out forwards; }
+      .word { fill: #88C0D0; opacity: 0; animation: rotate 12s ease-in-out infinite; }
+      .w2 { animation-delay: 3s; } .w3 { animation-delay: 6s; } .w4 { animation-delay: 9s; }
+      .fixed { fill: #ECEFF4; animation: fixedRole 12s ease-in-out infinite; }
       @keyframes rotate {
         0%   { opacity: 0; transform: translateY(8px); }
-        6%   { opacity: 1; transform: translateY(0); }
-        28%  { opacity: 1; transform: translateY(0); }
-        34%  { opacity: 0; transform: translateY(-8px); }
+        4%   { opacity: 1; transform: translateY(0); }
+        21%  { opacity: 1; transform: translateY(0); }
+        25%  { opacity: 0; transform: translateY(-8px); }
         100% { opacity: 0; transform: translateY(-8px); }
       }
+      @keyframes fixedRole { 0%, 72% { opacity: 1; } 75%, 97% { opacity: 0; } 100% { opacity: 1; } }
     </style>
         <defs>
               <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -60,6 +61,7 @@
           <text class="word w1" x="421" y="112" text-anchor="end" dominant-baseline="middle">DevOps</text>
           <text class="word w2" x="421" y="112" text-anchor="end" dominant-baseline="middle">SRE</text>
           <text class="word w3" x="421" y="112" text-anchor="end" dominant-baseline="middle">Platform</text>
+          <text class="word w4" x="427" y="112" text-anchor="middle" dominant-baseline="middle">Kubestronaut</text>
           <text class="fixed" x="429" y="112" text-anchor="start" dominant-baseline="middle">Engineer</text>
         </g>
       </svg>
